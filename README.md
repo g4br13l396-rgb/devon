@@ -25,7 +25,7 @@ orologio meccanico: si vedono solo attraverso le finestre.
 ```
 python3 tools/gen.py && python3 tools/preview.py
 ```
-Font: Liberation Sans Narrow Bold (licenza SIL Open Font License).
+Font: Roboto Condensed SemiBold (licenza SIL Open Font License).
 
 ## Build e installazione
 Ogni push su `main` avvia GitHub Actions, che compila l'APK e lo pubblica sul ramo `apk` (`devon.apk`).

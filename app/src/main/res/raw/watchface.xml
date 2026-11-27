@@ -12,123 +12,123 @@
       <PartText x="196" y="160" width="50" height="50">
         <Transform target="x" value="196.35 + 50.060 * (0 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="159.53 + -82.679 * (0 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 24) % 6"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 24) % 6"/></Template></Font></Text>
       </PartText>
       <PartText x="246" y="77" width="50" height="50">
         <Transform target="x" value="196.35 + 50.060 * (1 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="159.53 + -82.679 * (1 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 25) % 6"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 25) % 6"/></Template></Font></Text>
       </PartText>
       <PartText x="296" y="-6" width="50" height="50">
         <Transform target="x" value="196.35 + 50.060 * (2 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="159.53 + -82.679 * (2 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 26) % 6"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 26) % 6"/></Template></Font></Text>
       </PartText>
       <PartText x="245" y="162" width="50" height="50">
         <Transform target="x" value="244.80 + 32.297 * (0 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="162.44 + -53.289 * (0 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 40) % 10"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 40) % 10"/></Template></Font></Text>
       </PartText>
       <PartText x="277" y="109" width="50" height="50">
         <Transform target="x" value="244.80 + 32.297 * (1 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="162.44 + -53.289 * (1 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 41) % 10"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 41) % 10"/></Template></Font></Text>
       </PartText>
       <PartText x="309" y="56" width="50" height="50">
         <Transform target="x" value="244.80 + 32.297 * (2 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="162.44 + -53.289 * (2 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 42) % 10"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 42) % 10"/></Template></Font></Text>
       </PartText>
       <PartText x="342" y="3" width="50" height="50">
         <Transform target="x" value="244.80 + 32.297 * (3 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="162.44 + -53.289 * (3 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 43) % 10"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="38" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 43) % 10"/></Template></Font></Text>
       </PartText>
       <!-- nastro diagonale vicino alla data: decina precedente e unità precedente, scorre verso il basso -->
       <PartText x="107" y="368" width="47" height="47">
         <Transform target="x" value="183.40 + 38.433 * (-2 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="240.57 + -63.624 * (-2 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 22) % 6"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 22) % 6"/></Template></Font></Text>
       </PartText>
       <PartText x="143" y="368" width="47" height="47">
         <Transform target="x" value="219.90 + 38.433 * (-2 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="240.57 + -63.624 * (-2 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 38) % 10"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 38) % 10"/></Template></Font></Text>
       </PartText>
       <PartText x="145" y="304" width="47" height="47">
         <Transform target="x" value="183.40 + 38.433 * (-1 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="240.57 + -63.624 * (-1 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 23) % 6"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 23) % 6"/></Template></Font></Text>
       </PartText>
       <PartText x="181" y="304" width="47" height="47">
         <Transform target="x" value="219.90 + 38.433 * (-1 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="240.57 + -63.624 * (-1 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 39) % 10"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 39) % 10"/></Template></Font></Text>
       </PartText>
       <PartText x="183" y="241" width="47" height="47">
         <Transform target="x" value="183.40 + 38.433 * (0 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="240.57 + -63.624 * (0 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 24) % 6"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 24) % 6"/></Template></Font></Text>
       </PartText>
       <PartText x="220" y="241" width="47" height="47">
         <Transform target="x" value="219.90 + 38.433 * (0 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="y" value="240.57 + -63.624 * (0 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 40) % 10"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="36" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 40) % 10"/></Template></Font></Text>
       </PartText>
       <PartImage x="0" y="0" width="450" height="450"><Image resource="patch1"/></PartImage>
       <!-- nastro delle ore: ora precedente (sx), ora attuale (finestra ORE) -->
       <PartText x="-35" y="163" width="75" height="75">
         <Transform target="x" value="97.20 + 66.208 * (-2 + (([MINUTE] == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="58" color="#FFEDEDED"><Template>%02d<Parameter expression="(([HOUR_0_23]) + 94) % 24"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="58" color="#FFEDEDED"><Template>%02d<Parameter expression="(([HOUR_0_23]) + 94) % 24"/></Template></Font></Text>
       </PartText>
       <PartText x="31" y="163" width="75" height="75">
         <Transform target="x" value="97.20 + 66.208 * (-1 + (([MINUTE] == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="58" color="#FFEDEDED"><Template>%02d<Parameter expression="(([HOUR_0_23]) + 95) % 24"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="58" color="#FFEDEDED"><Template>%02d<Parameter expression="(([HOUR_0_23]) + 95) % 24"/></Template></Font></Text>
       </PartText>
       <PartText x="97" y="163" width="75" height="75">
         <Transform target="x" value="97.20 + 66.208 * (0 + (([MINUTE] == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="58" color="#FFEDEDED"><Template>%02d<Parameter expression="(([HOUR_0_23]) + 96) % 24"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="58" color="#FFEDEDED"><Template>%02d<Parameter expression="(([HOUR_0_23]) + 96) % 24"/></Template></Font></Text>
       </PartText>
       <PartText x="163" y="163" width="75" height="75">
         <Transform target="x" value="97.20 + 66.208 * (1 + (([MINUTE] == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="58" color="#FFEDEDED"><Template>%02d<Parameter expression="(([HOUR_0_23]) + 97) % 24"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="58" color="#FFEDEDED"><Template>%02d<Parameter expression="(([HOUR_0_23]) + 97) % 24"/></Template></Font></Text>
       </PartText>
       <!-- nastro grande a destra: ora successiva -->
       <PartText x="199" y="161" width="39" height="80">
         <Transform target="x" value="309.29 + 109.809 * (-1 + (([MINUTE] == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="61" color="#FFEDEDED"><Template>%d<Parameter expression="floor((([HOUR_0_23]) + 96) % 24 / 10)"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="61" color="#FFEDEDED"><Template>%d<Parameter expression="floor((([HOUR_0_23]) + 96) % 24 / 10)"/></Template></Font></Text>
       </PartText>
       <PartText x="256" y="161" width="39" height="80">
         <Transform target="x" value="366.14 + 109.809 * (-1 + (([MINUTE] == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="61" color="#FFEDEDED"><Template>%d<Parameter expression="(([HOUR_0_23]) + 96) % 24 % 10"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="61" color="#FFEDEDED"><Template>%d<Parameter expression="(([HOUR_0_23]) + 96) % 24 % 10"/></Template></Font></Text>
       </PartText>
       <PartText x="309" y="161" width="39" height="80">
         <Transform target="x" value="309.29 + 109.809 * (0 + (([MINUTE] == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="61" color="#FFEDEDED"><Template>%d<Parameter expression="floor((([HOUR_0_23]) + 97) % 24 / 10)"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="61" color="#FFEDEDED"><Template>%d<Parameter expression="floor((([HOUR_0_23]) + 97) % 24 / 10)"/></Template></Font></Text>
       </PartText>
       <PartText x="366" y="161" width="39" height="80">
         <Transform target="x" value="366.14 + 109.809 * (0 + (([MINUTE] == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="61" color="#FFEDEDED"><Template>%d<Parameter expression="(([HOUR_0_23]) + 97) % 24 % 10"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="61" color="#FFEDEDED"><Template>%d<Parameter expression="(([HOUR_0_23]) + 97) % 24 % 10"/></Template></Font></Text>
       </PartText>
       <PartImage x="0" y="0" width="450" height="450"><Image resource="patch2"/></PartImage>
       <!-- finestra MINUTI: rulli verticali decine / unità -->
       <PartText x="187" y="133" width="55" height="55">
         <Transform target="y" value="176.62 + 43.600 * (-1 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="alpha" value="(([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? 255.0 * clamp(1.0 - [SECOND_MILLISECOND] * 3.2, 0.0, 1.0) : 0.0)"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 23) % 6"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 23) % 6"/></Template></Font></Text>
       </PartText>
       <PartText x="187" y="177" width="55" height="55">
         <Transform target="y" value="176.62 + 43.600 * (0 + (([MINUTE] % 10 == 0 &amp;&amp; [SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 24) % 6"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="((floor([MINUTE] / 10)) + 24) % 6"/></Template></Font></Text>
       </PartText>
       <PartText x="234" y="133" width="55" height="55">
         <Transform target="y" value="176.62 + 43.600 * (-1 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
         <Transform target="alpha" value="(([SECOND_MILLISECOND] &lt; 0.5) ? 255.0 * clamp(1.0 - [SECOND_MILLISECOND] * 3.2, 0.0, 1.0) : 0.0)"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 39) % 10"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 39) % 10"/></Template></Font></Text>
       </PartText>
       <PartText x="234" y="177" width="55" height="55">
         <Transform target="y" value="176.62 + 43.600 * (0 + (([SECOND_MILLISECOND] &lt; 0.5) ? (1.0 - (1.0 + 2.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0) + 1.4 * ([SECOND_MILLISECOND] * 2.0 - 1.0) * ([SECOND_MILLISECOND] * 2.0 - 1.0))) : 0.0))"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 40) % 10"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="((([MINUTE] % 10)) + 40) % 10"/></Template></Font></Text>
       </PartText>
       <!-- nastro sottile dei secondi: scorre in continuo sotto la cornice fissa -->
       <PartImage x="-35" y="256" width="798" height="23">
@@ -138,21 +138,21 @@
       <PartImage x="0" y="0" width="450" height="450"><Image resource="cover"/></PartImage>
       <!-- data, batteria, passi -->
       <PartText x="98" y="299" width="55" height="19">
-        <Text align="CENTER"><Font family="narrow_bold" size="14" color="#FFF1F1F1"><Upper><Template>%s %d<Parameter expression="[DAY_OF_WEEK_S]"/><Parameter expression="[DAY]"/></Template></Upper></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="14" color="#FFF1F1F1"><Upper><Template>%s %d<Parameter expression="[DAY_OF_WEEK_S]"/><Parameter expression="[DAY]"/></Template></Upper></Font></Text>
       </PartText>
       <PartText x="98" y="312" width="55" height="19">
-        <Text align="CENTER"><Font family="narrow_bold" size="14" color="#FFF1F1F1"><Upper><Template>%s<Parameter expression="[MONTH_S]"/></Template></Upper></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="14" color="#FFF1F1F1"><Upper><Template>%s<Parameter expression="[MONTH_S]"/></Template></Upper></Font></Text>
       </PartText>
       <PartText x="106" y="353" width="39" height="20">
-        <Text align="CENTER"><Font family="narrow_bold" size="15" color="#FFF1F1F1"><Template>%d%%<Parameter expression="[BATTERY_PERCENT]"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="15" color="#FFF1F1F1"><Template>%d%%<Parameter expression="[BATTERY_PERCENT]"/></Template></Font></Text>
       </PartText>
       <PartText x="334" y="317" width="48" height="27">
         <Transform target="alpha" value="[STEP_COUNT] &gt;= 1000 ? 255 : 0"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="20" color="#FFF1F1F1"><Template>%d.%03d<Parameter expression="floor([STEP_COUNT] / 1000)"/><Parameter expression="[STEP_COUNT] % 1000"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="20" color="#FFF1F1F1"><Template>%d.%03d<Parameter expression="floor([STEP_COUNT] / 1000)"/><Parameter expression="[STEP_COUNT] % 1000"/></Template></Font></Text>
       </PartText>
       <PartText x="334" y="317" width="48" height="27">
         <Transform target="alpha" value="[STEP_COUNT] &lt; 1000 ? 255 : 0"/>
-        <Text align="CENTER"><Font family="narrow_bold" size="20" color="#FFF1F1F1"><Template>%d<Parameter expression="[STEP_COUNT]"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="20" color="#FFF1F1F1"><Template>%d<Parameter expression="[STEP_COUNT]"/></Template></Font></Text>
       </PartText>
     </Group>
 
@@ -160,13 +160,13 @@
       <Variant mode="AMBIENT" target="alpha" value="255"/>
       <PartImage x="0" y="0" width="450" height="450"><Image resource="aod"/></PartImage>
       <PartText x="97" y="163" width="75" height="75" alpha="170">
-        <Text align="CENTER"><Font family="narrow_bold" size="58" color="#FFEDEDED"><Template>%02d<Parameter expression="[HOUR_0_23]"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="58" color="#FFEDEDED"><Template>%02d<Parameter expression="[HOUR_0_23]"/></Template></Font></Text>
       </PartText>
       <PartText x="187" y="177" width="55" height="55" alpha="170">
-        <Text align="CENTER"><Font family="narrow_bold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="floor([MINUTE] / 10)"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="floor([MINUTE] / 10)"/></Template></Font></Text>
       </PartText>
       <PartText x="234" y="177" width="55" height="55" alpha="170">
-        <Text align="CENTER"><Font family="narrow_bold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="([MINUTE] % 10)"/></Template></Font></Text>
+        <Text align="CENTER"><Font family="roboto_cond_semibold" size="43" color="#FFEDEDED"><Template>%d<Parameter expression="([MINUTE] % 10)"/></Template></Font></Text>
       </PartText>
     </Group>
   </Scene>

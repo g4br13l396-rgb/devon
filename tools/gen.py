@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = os.path.join(ROOT, "app/src/main/res")
 SRC = os.path.join(ROOT, "tools/src")
-FONT = os.path.join(RES, "font/narrow_bold.ttf")
+FONT = os.path.join(RES, "font/roboto_cond_semibold.ttf")
 
 N = 1254          # lato immagine sorgente
 OUT = 450         # lato watchface
@@ -206,7 +206,7 @@ def cell(cx, cy, dx, dy, slot, kind, size, tmpl, params, fade=False, boxw=None):
                  f'255.0 * clamp(1.0 - {SM} * 3.2, 0.0, 1.0) : 0.0)"/>')
     ps = "".join(f'<Parameter expression="{p}"/>' for p in params)
     return (f'      <PartText x="{x0:.2f}" y="{y0:.2f}" width="{bw:.2f}" height="{bh:.2f}">{tr}{alpha}\n'
-            f'        <Text align="CENTER"><Font family="narrow_bold" size="{fs:.1f}" color="{TXT}">'
+            f'        <Text align="CENTER"><Font family="roboto_cond_semibold" size="{fs:.1f}" color="{TXT}">'
             f'<Template>{tmpl}{ps}</Template></Font></Text>\n      </PartText>\n')
 
 
@@ -271,7 +271,7 @@ def build_xml(PX, w_src):
         if upper:
             t = f"<Upper>{t}</Upper>"
         return (f'      <PartText x="{ox(cx) - w * B / 2:.2f}" y="{ox(cy) - h / 2:.2f}" width="{w * B:.2f}" height="{h:.2f}">{extra}\n'
-                f'        <Text align="CENTER"><Font family="narrow_bold" size="{fs:.1f}" color="#FFF1F1F1">{t}</Font></Text>\n'
+                f'        <Text align="CENTER"><Font family="roboto_cond_semibold" size="{fs:.1f}" color="#FFF1F1F1">{t}</Font></Text>\n'
                 '      </PartText>\n')
     a(txt(318, 886, 170, 44, "%s %d", ["[DAY_OF_WEEK_S]", "[DAY]"], upper=True))
     a(txt(318, 926, 170, 44, "%s", ["[MONTH_S]"], upper=True))
@@ -291,7 +291,7 @@ def build_xml(PX, w_src):
         bw, bh = fs * 1.3, fs * 1.3
         ps = "".join(f'<Parameter expression="{q}"/>' for q in params)
         return (f'      <PartText x="{ox(cx) - bw / 2:.2f}" y="{ox(cy) - bh / 2:.2f}" width="{bw:.2f}" height="{bh:.2f}" alpha="{alpha}">\n'
-                f'        <Text align="CENTER"><Font family="narrow_bold" size="{fs:.1f}" color="{TXT}"><Template>{tmpl}{ps}</Template></Font></Text>\n'
+                f'        <Text align="CENTER"><Font family="roboto_cond_semibold" size="{fs:.1f}" color="{TXT}"><Template>{tmpl}{ps}</Template></Font></Text>\n'
                 '      </PartText>\n')
     a(static(347, 552, 178, "%02d", [H]))
     a(static(596, 563, 132, "%d", [TN]))
