@@ -11,6 +11,7 @@ Strati (dal basso):
 I numeri dei nastri si vedono solo attraverso le finestre del coperchio.
 """
 import os
+import re
 import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -296,8 +297,12 @@ def build_xml(PX, w_src):
     a(static(596, 563, 132, "%d", [TN]))
     a(static(742, 563, 132, "%d", [UN]))
     a('    </Group>\n  </Scene>\n</WatchFace>\n')
+    xml = "".join(p)
+    # Watch Face Format: posizioni, dimensioni e corpo del carattere come numeri interi
+    xml = re.sub(r'\b(x|y|width|height|size)="(-?\d+(?:\.\d+)?)"',
+                 lambda m: f'{m.group(1)}="{int(round(float(m.group(2))))}"', xml)
     with open(os.path.join(RES, "raw", "watchface.xml"), "w") as fh:
-        fh.write("".join(p))
+        fh.write(xml)
 
 
 if __name__ == "__main__":
